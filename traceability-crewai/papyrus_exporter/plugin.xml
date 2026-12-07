@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.core.runtime.applications" id="export">
+    <application visible="false">
+      <run class="org.wku.traceability.papyrus.exporter.ExportApplication"/>
+    </application>
+  </extension>
+  <extension point="org.eclipse.ui.startup">
+    <startup class="org.wku.traceability.papyrus.exporter.ExportStartup"/>
+  </extension>
+</plugin>

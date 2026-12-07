@@ -1,0 +1,1138 @@
+{
+  "contract_version": "coding.sqlserver.projection.v1",
+  "authorship": "author-written deterministic Design projection; not model-authored",
+  "execution_status": "NOT_RUN",
+  "minimum_sql_server_version": "2016 (13.x); secondary nonclustered keys can exceed 900 bytes",
+  "tables": {
+    "artifact_type": {
+      "columns": [
+        {
+          "name": "artifact_type_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": true,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "type_name",
+          "source_type": "VARCHAR(50)",
+          "storage_type": "NVARCHAR(100)",
+          "kind": "string",
+          "max_chars": 50,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": true,
+          "foreign_key": null,
+          "exact_helper": "__exact_type_name"
+        }
+      ],
+      "primary_key": [
+        "artifact_type_id"
+      ],
+      "indexes": []
+    },
+    "trace_link_kind": {
+      "columns": [
+        {
+          "name": "link_kind_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": true,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "kind_name",
+          "source_type": "VARCHAR(30)",
+          "storage_type": "NVARCHAR(60)",
+          "kind": "string",
+          "max_chars": 30,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": true,
+          "foreign_key": null,
+          "exact_helper": "__exact_kind_name"
+        }
+      ],
+      "primary_key": [
+        "link_kind_id"
+      ],
+      "indexes": []
+    },
+    "trace_status": {
+      "columns": [
+        {
+          "name": "trace_status_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": true,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "status_name",
+          "source_type": "VARCHAR(20)",
+          "storage_type": "NVARCHAR(40)",
+          "kind": "string",
+          "max_chars": 20,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": true,
+          "foreign_key": null,
+          "exact_helper": "__exact_status_name"
+        }
+      ],
+      "primary_key": [
+        "trace_status_id"
+      ],
+      "indexes": []
+    },
+    "stakeholder": {
+      "columns": [
+        {
+          "name": "stakeholder_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_stakeholder_id"
+        },
+        {
+          "name": "name",
+          "source_type": "VARCHAR(100)",
+          "storage_type": "NVARCHAR(200)",
+          "kind": "string",
+          "max_chars": 100,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "title",
+          "source_type": "VARCHAR(100)",
+          "storage_type": "NVARCHAR(200)",
+          "kind": "string",
+          "max_chars": 100,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "role",
+          "source_type": "VARCHAR(80)",
+          "storage_type": "NVARCHAR(160)",
+          "kind": "string",
+          "max_chars": 80,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "affiliation",
+          "source_type": "VARCHAR(120)",
+          "storage_type": "NVARCHAR(240)",
+          "kind": "string",
+          "max_chars": 120,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "contact_id",
+          "source_type": "VARCHAR(100)",
+          "storage_type": "NVARCHAR(200)",
+          "kind": "string",
+          "max_chars": 100,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": true,
+          "foreign_key": null,
+          "exact_helper": "__exact_contact_id"
+        }
+      ],
+      "primary_key": [
+        "stakeholder_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "name"
+          ],
+          "reason": "Derived: To optimize queries searching for stakeholders by name, which is a likely access pattern for identifying stakeholders in traceability activities."
+        }
+      ]
+    },
+    "structured_timestamp": {
+      "columns": [
+        {
+          "name": "ts_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": true,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "Year",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "Month",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "Day",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "Hour",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "Minute",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "ts_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "Year",
+            "Month",
+            "Day"
+          ],
+          "reason": "To optimize queries that filter or sort by date ranges, such as finding events within a specific year or month."
+        }
+      ]
+    },
+    "artifact": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "Name",
+          "source_type": "VARCHAR(120)",
+          "storage_type": "NVARCHAR(240)",
+          "kind": "string",
+          "max_chars": 120,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "location_uri",
+          "source_type": "VARCHAR(255)",
+          "storage_type": "NVARCHAR(510)",
+          "kind": "string",
+          "max_chars": 255,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "description",
+          "source_type": "TEXT",
+          "storage_type": "NVARCHAR(MAX)",
+          "kind": "string",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "artifact_type_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact_type",
+            "column": "artifact_type_id"
+          },
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "location_uri"
+          ],
+          "reason": "To optimize queries that search for artifacts by their external resource URI, such as locating files or tool resources quickly."
+        }
+      ]
+    },
+    "artifact_requirement": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "priority",
+          "source_type": "VARCHAR(20)",
+          "storage_type": "NVARCHAR(40)",
+          "kind": "string",
+          "max_chars": 20,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "priority"
+          ],
+          "reason": "Optional inferred index proposal for queries on supplied free-form priority text; no predefined priority vocabulary is imposed and no new query workflow is adopted."
+        }
+      ]
+    },
+    "artifact_model": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "modeling_tool",
+          "source_type": "VARCHAR(80)",
+          "storage_type": "NVARCHAR(160)",
+          "kind": "string",
+          "max_chars": 80,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "modeling_tool"
+          ],
+          "reason": "To optimize queries that search for artifacts by the modeling tool used, such as filtering by tool name for testing or analysis."
+        }
+      ]
+    },
+    "artifact_code": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "language",
+          "source_type": "VARCHAR(50)",
+          "storage_type": "NVARCHAR(100)",
+          "kind": "string",
+          "max_chars": 50,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "language"
+          ],
+          "reason": "To optimize queries that frequently filter code artifacts by language, improving search performance based on inferred common access patterns."
+        }
+      ]
+    },
+    "artifact_test": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "test_type",
+          "source_type": "VARCHAR(50)",
+          "storage_type": "NVARCHAR(100)",
+          "kind": "string",
+          "max_chars": 50,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "test_type"
+          ],
+          "reason": "To optimize queries that filter test artifacts by test category, such as retrieving all unit tests, based on inferred common access patterns."
+        }
+      ]
+    },
+    "artifact_hardware": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "name",
+          "source_type": "VARCHAR(120)",
+          "storage_type": "NVARCHAR(240)",
+          "kind": "string",
+          "max_chars": 120,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "part_number",
+          "source_type": "VARCHAR(80)",
+          "storage_type": "NVARCHAR(160)",
+          "kind": "string",
+          "max_chars": 80,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "name"
+          ],
+          "reason": "To optimize queries that filter hardware artifacts by their specific name, as name is a critical identifier and may be frequently accessed, based on inferred engineering choices."
+        }
+      ]
+    },
+    "artifact_document": {
+      "columns": [
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "file_format",
+          "source_type": "VARCHAR(30)",
+          "storage_type": "NVARCHAR(60)",
+          "kind": "string",
+          "max_chars": 30,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "artifact_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "file_format"
+          ],
+          "reason": "To optimize queries that filter document artifacts by file format, such as finding all PDF documents, based on inferred common access patterns."
+        }
+      ]
+    },
+    "artifact_version": {
+      "columns": [
+        {
+          "name": "version_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_version_id"
+        },
+        {
+          "name": "artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_artifact_id"
+        },
+        {
+          "name": "change_comment",
+          "source_type": "TEXT",
+          "storage_type": "NVARCHAR(MAX)",
+          "kind": "string",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "ts_created_at",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "structured_timestamp",
+            "column": "ts_id"
+          },
+          "exact_helper": null
+        },
+        {
+          "name": "created_by_stakeholder_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "stakeholder",
+            "column": "stakeholder_id"
+          },
+          "exact_helper": "__exact_created_by_stakeholder_id"
+        }
+      ],
+      "primary_key": [
+        "version_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "artifact_id"
+          ],
+          "reason": "Inferred that artifact_id is frequently queried for retrieving version histories, optimizing performance for such access patterns."
+        }
+      ]
+    },
+    "traceability_link": {
+      "columns": [
+        {
+          "name": "link_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_link_id"
+        },
+        {
+          "name": "source_artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_source_artifact_id"
+        },
+        {
+          "name": "target_artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_target_artifact_id"
+        },
+        {
+          "name": "link_kind_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "trace_link_kind",
+            "column": "link_kind_id"
+          },
+          "exact_helper": null
+        },
+        {
+          "name": "trace_status_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "trace_status",
+            "column": "trace_status_id"
+          },
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "link_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "source_artifact_id"
+          ],
+          "reason": "Inferred that source_artifact_id is commonly used for filtering trace links, enhancing query efficiency for artifact-based searches."
+        },
+        {
+          "columns": [
+            "target_artifact_id"
+          ],
+          "reason": "Inferred that target_artifact_id is frequently queried for trace relationships, optimizing performance for target-oriented lookups."
+        }
+      ]
+    },
+    "trace_evidence": {
+      "columns": [
+        {
+          "name": "evidence_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_evidence_id"
+        },
+        {
+          "name": "trace_link_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "traceability_link",
+            "column": "link_id"
+          },
+          "exact_helper": "__exact_trace_link_id"
+        },
+        {
+          "name": "rationale",
+          "source_type": "TEXT",
+          "storage_type": "NVARCHAR(MAX)",
+          "kind": "string",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "notes",
+          "source_type": "TEXT",
+          "storage_type": "NVARCHAR(MAX)",
+          "kind": "string",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        },
+        {
+          "name": "ts_recorded_at",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "structured_timestamp",
+            "column": "ts_id"
+          },
+          "exact_helper": null
+        },
+        {
+          "name": "created_by_stakeholder_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "stakeholder",
+            "column": "stakeholder_id"
+          },
+          "exact_helper": "__exact_created_by_stakeholder_id"
+        },
+        {
+          "name": "modified_by_stakeholder_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "stakeholder",
+            "column": "stakeholder_id"
+          },
+          "exact_helper": "__exact_modified_by_stakeholder_id"
+        },
+        {
+          "name": "ts_modified_at",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": {
+            "table": "structured_timestamp",
+            "column": "ts_id"
+          },
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "evidence_id"
+      ],
+      "indexes": [
+        {
+          "columns": [
+            "trace_link_id"
+          ],
+          "reason": "Inferred that trace_link_id is a key access point for retrieving evidence associated with specific trace links, optimizing performance for evidence queries based on trace links."
+        }
+      ]
+    },
+    "traceability_rule": {
+      "columns": [
+        {
+          "name": "rule_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": "__exact_rule_id"
+        },
+        {
+          "name": "rule_description",
+          "source_type": "TEXT",
+          "storage_type": "NVARCHAR(MAX)",
+          "kind": "string",
+          "max_chars": null,
+          "nullable": true,
+          "identity": false,
+          "primary_key": false,
+          "unique": false,
+          "foreign_key": null,
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "rule_id"
+      ],
+      "indexes": []
+    },
+    "rule_allowed_link_kind_junction": {
+      "columns": [
+        {
+          "name": "rule_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "traceability_rule",
+            "column": "rule_id"
+          },
+          "exact_helper": "__exact_rule_id"
+        },
+        {
+          "name": "link_kind_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "trace_link_kind",
+            "column": "link_kind_id"
+          },
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "rule_id",
+        "link_kind_id"
+      ],
+      "indexes": []
+    },
+    "trace_rule_artifacttype_junction": {
+      "columns": [
+        {
+          "name": "rule_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "traceability_rule",
+            "column": "rule_id"
+          },
+          "exact_helper": "__exact_rule_id"
+        },
+        {
+          "name": "artifact_type_id",
+          "source_type": "INT",
+          "storage_type": "INT",
+          "kind": "integer",
+          "max_chars": null,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact_type",
+            "column": "artifact_type_id"
+          },
+          "exact_helper": null
+        }
+      ],
+      "primary_key": [
+        "rule_id",
+        "artifact_type_id"
+      ],
+      "indexes": []
+    },
+    "req_stakeholder_junction": {
+      "columns": [
+        {
+          "name": "req_artifact_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "artifact_requirement",
+            "column": "artifact_id"
+          },
+          "exact_helper": "__exact_req_artifact_id"
+        },
+        {
+          "name": "stakeholder_id",
+          "source_type": "VARCHAR(64)",
+          "storage_type": "NVARCHAR(128)",
+          "kind": "string",
+          "max_chars": 64,
+          "nullable": false,
+          "identity": false,
+          "primary_key": true,
+          "unique": false,
+          "foreign_key": {
+            "table": "stakeholder",
+            "column": "stakeholder_id"
+          },
+          "exact_helper": "__exact_stakeholder_id"
+        }
+      ],
+      "primary_key": [
+        "req_artifact_id",
+        "stakeholder_id"
+      ],
+      "indexes": []
+    }
+  },
+  "comparison": "Exact original UTF-16 bytes plus nonzero sentinel; no trimming, folding or normalization",
+  "unicode_length": "NVARCHAR capacity 2*source characters; SC LEN(CAST(value AS NVARCHAR(MAX))+N'#')-1 CHECK retains trailing spaces"
+}

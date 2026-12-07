@@ -1,0 +1,313 @@
+{
+  "schema_version": "design-input-scope-v1",
+  "scope": "Own-group Design input adaptation only",
+  "source_requirements_path": "submission/assignment3/requirements/reviewed_requirements.jsonl",
+  "source_requirements_sha256": "0a2f437e4b0bda2299d2909bfeba8dc6e4bb3c80b34ec793e7ab530c6afe3fe7",
+  "classification_authority": {
+    "classified_by": "Codex",
+    "authorization": "User authorized the approved Design revision implementation on 2026-10-16; classification is a Design-stage normalization, not per-item instructor/human approval.",
+    "status": "approved_for_design_scope",
+    "upstream_requirement_records_modified": false
+  },
+  "classification_policy": "Classify a requirement as FR when it specifies a concrete capability, operation, data item/relationship, state transition or business validation. NFR describes a quality target or operational constraint. Do not fabricate NFRs to populate an empty category. All 33 current statements prescribe functional behavior or data rules, while upstream requirement_type remains null.",
+  "req_agent_responsibility": "Req Agent still outputs FR and NFR; this Design adapter consumes only reviewed FR. Upstream Req implementation and deliverables are unchanged.",
+  "classifications": [
+    {
+      "requirement_id": "REQ-001",
+      "requirement_text_sha256": "1f6ac61c6036aa8ccb96c6af2043f5f58e85b05626ef19bf8916234a4ddef62a",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies the artifact categorization operation and its allowed enumeration values."
+    },
+    {
+      "requirement_id": "REQ-002",
+      "requirement_text_sha256": "762a16b4098f7f8ab7cba854ff062e7d7792c963dd64875b1c3e0b0d591e9496",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies assignment and updating of link state values as system behavior."
+    },
+    {
+      "requirement_id": "REQ-003",
+      "requirement_text_sha256": "3543b3358d10022f754c5761c522776f48ce9a453f95a5cd6417ff93aa4a34b1",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies recording timestamp data and the required timestamp components."
+    },
+    {
+      "requirement_id": "REQ-004",
+      "requirement_text_sha256": "64f4b044589c9807390cf409cdb8973bd11c34f25fc4b0e0f50f8634a6301ede",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies a requirement-to-stakeholder association capability and multiplicity."
+    },
+    {
+      "requirement_id": "REQ-005",
+      "requirement_text_sha256": "cb0398f067f12e35a8e95003afd8d70e3e88ba26e452dd07dd52ef8d18050a3e",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies distinct persisted source and target references for a link."
+    },
+    {
+      "requirement_id": "REQ-006",
+      "requirement_text_sha256": "47e6c6bc49e4820d9bd85f972187f7d3af2deeb8e20cc3a000517a0a53939e1e",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies rule-enforcement behavior for permitted link kinds."
+    },
+    {
+      "requirement_id": "REQ-007",
+      "requirement_text_sha256": "34f19ee5731d749fe8e6e7814870235ab824d7457a7cbce6b4ff1e72aa786064",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies the link-validation operation and its Boolean result."
+    },
+    {
+      "requirement_id": "REQ-008",
+      "requirement_text_sha256": "4ca74ffee781303e3b6660ca115a4d874fc860fe55afa6c36052877ea1eb3178",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies artifact storage and concrete identifying/descriptive fields."
+    },
+    {
+      "requirement_id": "REQ-009",
+      "requirement_text_sha256": "6d235a5fdf728bb8c3c2ac6fe686165c9dbef6a16379d49861ed35316dcd18fe",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies artifact-version creation/storage, fields and timestamp association."
+    },
+    {
+      "requirement_id": "REQ-010",
+      "requirement_text_sha256": "73716cc8cf6d74db4798a13b77bc2aee1eabcbe91127111d23cc1cba65654282",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies a requirement-artifact association capability with multiple stakeholders."
+    },
+    {
+      "requirement_id": "REQ-011",
+      "requirement_text_sha256": "d31cd6233cec7f05cc4a8a638e482c6c0e2183cfe7f41f2194bd70ed4bd6c30b",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies link creation and unique link identification."
+    },
+    {
+      "requirement_id": "REQ-012",
+      "requirement_text_sha256": "f63257cf4887c055a22d019ef59e401058afab36a2a9be3d2f2a1a98c84e4f5f",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies link classification using a concrete set of enumeration values."
+    },
+    {
+      "requirement_id": "REQ-013",
+      "requirement_text_sha256": "077af74487222991bd4b593c818eab04e205e468c22e209b53c5412e292711f7",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies persisted link status using defined state values."
+    },
+    {
+      "requirement_id": "REQ-014",
+      "requirement_text_sha256": "97f2746ae1090faff8728054d9a865886dc8b9b16ee4abaf610c21c3f680ac77",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies evidence storage, its link reference and concrete evidence fields."
+    },
+    {
+      "requirement_id": "REQ-015",
+      "requirement_text_sha256": "6701325fda69ed768445c97c4faa6e14eca82c9591763a860b041d388401eb19",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies a rule-based link-validation mechanism."
+    },
+    {
+      "requirement_id": "REQ-016",
+      "requirement_text_sha256": "3ad483053d4d52035677ca48bd3bcf46caf184a9751e90caf7a6ebd8cc0b59ba",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of requirement artifacts with a priority data field."
+    },
+    {
+      "requirement_id": "REQ-017",
+      "requirement_text_sha256": "3eaa54555d587f6e2f717e419851af1792e9bd5622830252a6f64285765cb379",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of model artifacts with a modeling-tool data field."
+    },
+    {
+      "requirement_id": "REQ-018",
+      "requirement_text_sha256": "f3dc54eab96564510c3897dbe4e8767ef5a8b9e11fac89dcef9654feecbbb01a",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of code artifacts with a language data field."
+    },
+    {
+      "requirement_id": "REQ-019",
+      "requirement_text_sha256": "6f59be6a840af6102b47e1a78ef7ca67ca9f0ee9b5736b5edb143a69984722d9",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of test artifacts with a test-type data field."
+    },
+    {
+      "requirement_id": "REQ-020",
+      "requirement_text_sha256": "265182870cdee48794b7c61407897983d56c08c1a95f8512272c34b0633b17d2",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of hardware artifacts with name and part-number data fields."
+    },
+    {
+      "requirement_id": "REQ-021",
+      "requirement_text_sha256": "99ce5070d411850d7893a39226a020bc1dc6403ebec1c84ffc3cf6ce78576f2e",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creation of document artifacts with a file-format data field."
+    },
+    {
+      "requirement_id": "REQ-023",
+      "requirement_text_sha256": "2ad62e63eca377b8cbec738b725e770e56b74cb5c2a5ad33839cf52823e5924c",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies stakeholder management with concrete stakeholder fields."
+    },
+    {
+      "requirement_id": "REQ-024",
+      "requirement_text_sha256": "9657e607c7a63505e1a3223163b106a38e4950d6d66bb3c3bb90d3c03a8a9253",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies timestamp storage with a unique identifier and calendar/time components."
+    },
+    {
+      "requirement_id": "REQ-036",
+      "requirement_text_sha256": "6bed619b2ba8d4f04c7c66409a01edd5f1f0382dce17f17d69f4ebc9133c3233",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies capture and storage of rationale data for traceability actions."
+    },
+    {
+      "requirement_id": "REQ-037",
+      "requirement_text_sha256": "6f9f63b456f495061b6b0ae047225311312fdc1dda119a37e15661d52a31b9d8",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies recording justification for link creation."
+    },
+    {
+      "requirement_id": "REQ-038",
+      "requirement_text_sha256": "04e6b743a9e683e1cea539d629dd5dd685447c9cf66c250671a65b3ec8945ad4",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies storage of supplementary freeform notes."
+    },
+    {
+      "requirement_id": "REQ-039",
+      "requirement_text_sha256": "d7fa8a72ed7e6b77eb5876a50085c907d64970aa7088d5001e004c2bc2729b43",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies recording evidence time as structured timestamp data."
+    },
+    {
+      "requirement_id": "REQ-040",
+      "requirement_text_sha256": "8cf80d904509525f295b8a7cfd814448aa6757d9c66c83a7d0cef0218c998eb5",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies creator/modifier stakeholder tracking for trace evidence; accountability is the purpose of this concrete behavior."
+    },
+    {
+      "requirement_id": "REQ-041",
+      "requirement_text_sha256": "57595729377453337a75a36a39618c605bbc46a95224a17f3f98d4ff6a45c6f2",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies unique rule identification and database-to-UML identifier mapping."
+    },
+    {
+      "requirement_id": "REQ-042",
+      "requirement_text_sha256": "8cb3c044d0853689adc147e5be2b24a17d02ace7d83a01e448155d1c6838bde5",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies a human-readable rule-logic explanation data item."
+    },
+    {
+      "requirement_id": "REQ-043",
+      "requirement_text_sha256": "e0f3a54c340d0db2e935093e3a7f7dbdce672cf8646e963f5dfe4429fead22b5",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies rule-specific enforcement of allowed link-kind values."
+    },
+    {
+      "requirement_id": "REQ-044",
+      "requirement_text_sha256": "0e3e8b406157307e76ccd999b53f4086a4cac6b612a0aa37bd645fa420a3ed83",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies an association between rules and artifact types."
+    },
+    {
+      "requirement_id": "REQ-045",
+      "requirement_text_sha256": "4cd01a6fd30e5294490002b773436ebb7d0ecb5f2c7364acc5ae390df4bc4fad",
+      "source_requirement_type": null,
+      "classification": "FR",
+      "status": "approved_for_design_scope",
+      "classified_by": "Codex",
+      "rationale": "Specifies management of requirement-to-stakeholder associations; traceability is the purpose of that concrete behavior."
+    }
+  ]
+}

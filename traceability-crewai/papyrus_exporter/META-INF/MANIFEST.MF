@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Traceability Papyrus PNG Exporter
+Bundle-SymbolicName: org.wku.traceability.papyrus.exporter;singleton:=true
+Bundle-Version: 1.0.0
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Require-Bundle: org.eclipse.equinox.app,
+ org.eclipse.core.runtime,
+ org.eclipse.core.resources,
+ org.eclipse.emf.common,
+ org.eclipse.ui,
+ org.eclipse.ui.ide.application,
+ org.eclipse.papyrus.infra.gmfdiag.export,
+ org.eclipse.swt
