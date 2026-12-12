@@ -2,6 +2,8 @@
 
 **Wenzhou-Kean University · CIS Capstone · Group 2 · Modeling and Design**
 
+**Yiwen Zhang 1195186 · Xiaoqian Zhang 1365436 · Zibo Qiao 1364003**
+
 This capstone explores how AI agents can support successive stages of software development by handing off structured, reviewable work. Group 2 focused on the **Design Agent** and used a **Traceability Management System** as its case study. The Design Agent turns functional requirements and software models into a specification that reviewers can inspect and a Coding Agent can use. The traceability application represents requirements, models, code, and tests as artifacts and records the relationships and evidence that connect them.
 
 ## Why traceability matters
